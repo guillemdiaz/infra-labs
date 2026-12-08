@@ -5,7 +5,7 @@ A minimal Docker-like container launcher built from standard Linux tools
 with `crane` and runs a command in isolated mount, PID, UTS, cgroup and 
 network namespaces.
 
-Based on the [iximiuz Labs Container Filesystem tutorial](https://labs.iximiuz.com/tutorials/container-filesystem-from-scratch).
+Based on the [iximiuz Labs How Container Filesystem Works: Building a Docker-like Container From Scratch tutorial](https://labs.iximiuz.com/tutorials/container-filesystem-from-scratch).
 
 ## How it works
 
