@@ -67,4 +67,3 @@ sudo ./bridge-net.sh status
 # Clean teardown (namespaces, bridge, and only the iptables rules added by this script)
 sudo ./bridge-net.sh down
 ```
-
