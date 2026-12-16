@@ -30,7 +30,7 @@ require_root() {
 }
 
 ns_exists() {
-  ip netns list | awk '{print $1}' | grep -Fxq "$1"
+  grep -Fxq "$1" < <(ip netns list | awk '{print $1}')
 }
 
 ipt_add_once() {
